@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claim Check</title><link rel="stylesheet" href="style.css"></head><body><main>
+<header><h1>Claim Check</h1><button id="auth" class="ghost">Sign in with Pollinations</button></header>
+<p class="sub">Fact-check what was said in a video or podcast, with the sources behind each verdict.</p>
+<div class="card">
+<label for="file"><b>1. Upload a recording</b> <span class="mute">(audio or video, up to 25 MB)</span></label><br>
+<input type="file" id="file" accept="audio/*,video/*">
+<p class="mute">or paste a transcript</p>
+<textarea id="text" rows="9" aria-label="Transcript"></textarea>
+<p><button id="go">Check the claims</button></p>
+<p class="mute">You pay from your own balance: about one transcription, up to 5 web searches ($0.007 each) and 6 short text requests. Recordings and text are sent to Pollinations.</p>
+</div>
+<p id="status" role="status"></p><div id="out"></div>
+<p class="mute">Verdicts are machine-generated from search snippets and can be wrong. Open the sources before repeating them.</p>
+</main><script src="pay.js"></script><script src="app.js"></script></body></html>
